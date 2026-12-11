@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Dino",
+    "file": "dino.bin",
+    "version": "1.0",
+    "description": "Классическая игра"
+  },
+  {
+    "name": "Snake",
+    "file": "snake.bin",
+    "version": "1.0",
+    "description": "Змейка"
+  }
+]
